@@ -8,6 +8,23 @@ A clean Flutter client for **Zoho CRM** (REST API v8, OAuth 2.0). Browse **Conta
 
 > Arabic documentation (Zoho CRM, OAuth flow, code walkthrough, interview Q&A): [docs/README.ar.md](docs/README.ar.md)
 
+## Screenshots (detailed walkthrough)
+All captured from the app running in demo mode (mock data, fictional people); screen 11 is the live-mode start screen.
+
+| # | Screen | What it shows |
+|---|---|---|
+| 01 | ![](docs/screenshots/01-contacts.png) | **Contacts list**: demo banner, search box, paged list, "New contact" button, Contacts / Leads tabs |
+| 02 | ![](docs/screenshots/02-search.png) | **Search** (debounced) filtering contacts as you type |
+| 03 | ![](docs/screenshots/03-detail.png) | **Contact detail**: email / phone are tappable, company, city, created time, record ID |
+| 04 | ![](docs/screenshots/04-new-contact.png) | **New contact form** |
+| 05 | ![](docs/screenshots/05-leads.png) | **Leads list** with lead status chips |
+| 06 | ![](docs/screenshots/06-search-no-results.png) | **Empty search result** (Zoho answers HTTP 204; the app shows a friendly empty state) |
+| 07 | ![](docs/screenshots/07-lead-detail.png) | **Lead detail** including Lead Status |
+| 08 | ![](docs/screenshots/08-new-contact-validation.png) | **Form validation**: Last Name is the only field Zoho requires |
+| 09 | ![](docs/screenshots/09-new-contact-filled.png) | **Filled form** ready to save |
+| 10 | ![](docs/screenshots/10-contact-created.png) | **After saving**: the new contact appears at the top of the list |
+| 11 | ![](docs/screenshots/11-connect-screen-live-mode.png) | **Live mode start screen**: paste the Self Client grant code (shown for the EU data center) |
+
 ## Features
 - List Contacts / Leads with infinite scroll and pull-to-refresh
 - Record detail (tap email / phone to launch mail / dialer)
